@@ -1,0 +1,470 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, system-ui, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue';
+}
+nav{
+    width:100% ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav img{
+    width: 90px;
+    height: 80px;
+    padding: 20px 0 0 0;
+}
+nav ul{
+    display: flex;
+    /* flex-wrap: wrap; */
+    list-style: none;
+    gap: 30px;
+    padding: 30px 0 0 0;
+
+}
+nav ul li a{
+    font-size: 14px;
+    color: rgb(88, 87, 87);
+    text-decoration: none;
+    text-align: center;
+}
+nav ul li a i{
+    text-align: center;
+    font-size: 16px;
+    color: rgb(88, 87, 87);
+}
+nav button{
+    font-size: 16px;
+    font-weight: 600;
+    color: #0A66C2;
+    background-color: white;
+    border: 1px solid ;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+.btn2{
+    background-color: #0A66C2;
+    color: white;
+}
+.btn2:hover{
+    background-color: #004182;
+}
+.togglebtn{
+    font-size: 20px;
+    display: none;
+    cursor: pointer;
+    position: relative;
+}
+#check{
+    display: none;
+}
+@media (max-width:768px){
+    nav ul {
+        position: absolute;
+        width: 100%;
+        height: auto;
+        top: 60px;
+        right: 0;
+        background-color: #0A66C2;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+    }
+    nav ul li{
+        margin: 5px 0;
+    }
+    nav ul li a{
+        color: white;
+        font-size: 20px;
+        font-weight: 600;
+    }
+    nav ul li a i{
+        color: white;
+    }
+    nav ul li a:hover{
+        color: black;
+    }
+    .togglebtn{
+        display: block;
+    }
+    #check:checked~ul{
+        display: flex;
+    }
+    
+}
+/* ------------------section1------------------ */
+
+section{
+    width: 100%;
+}
+.div1{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(270px,1fr));
+    align-items: center;
+    padding: 60px 0;
+}
+.limg,
+.rimg{
+    height:90% ;
+    width: 90%;
+}
+.btnb img{
+    height: 30px;
+    width: 30px;
+}
+
+.btnb{
+    display: block;
+    background-color: white;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    /* padding: 0 50px; */
+    border: 1px solid;
+    border-radius: 25px;
+    width: 100%;
+    height: 40px;
+    align-items: center;
+    margin: 20px 0;
+}
+.para1{
+    font-size: 38px;
+    text-align: center;
+}
+.para2{
+    font-size: 12px;
+    color: rgb(87, 86, 86);
+    text-align: center;
+}
+.para2 a{
+    text-decoration: none;
+    color:#0A66C2 ;
+}
+
+.para3{
+    text-align: center;
+    padding: 30px 0;
+}
+.para3 a{
+    color: #0A66C2;
+    font-weight: 600;
+}
+
+/* ----------section2-------------- */
+
+.div2{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    align-items: center;
+    background-color: #0A66C2;
+    padding: 80px 0;
+}
+
+.divtext{
+    padding: 0 0 0 60px;
+    align-self: self-start;
+}
+.pg1{
+    color: white;
+    font-size: 28px;
+    font-weight: 600;
+}
+.pg2{
+    color: white;
+    font-size: 20px;
+}
+
+.divbtn button{
+    background-color:#0A66C2 ;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 5px;
+}
+
+/* -----------section3------- */
+.div3{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    align-items: center;
+    background-color: white;
+    padding: 80px 0;
+}
+.divl{
+    font-size: 28px;
+    align-self: self-start;
+    padding: 0 0 0 60px;
+}
+.divr button{
+    color: black;
+    background-color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 5px;
+}
+ /* ------------section4--------- */
+ .div4{
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: #F1ECE5;
+    padding: 70px;
+    text-align: center;
+ }
+ .div4 p{
+    color: #B24020;
+    font-size: 32px;
+ }
+ .div4 button{
+    font-size: 16px;
+    font-weight: 600;
+    color:#0A66C2 ;
+    background-color: #F1ECE5;
+    border: 1px solid;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 20px 0;
+ }
+ /* ----------section5--------- */
+ .div5{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    align-items: center;
+    background-color: white;
+    padding: 80px 0;
+ }
+ .div5 button{
+    color: black;
+    background-color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 5px;
+ }
+  .left{
+    align-self: self-start;
+    padding: 0 0 0 60px;
+ }
+ .tpara{
+    font-size: 32px;
+ }
+ .bpara{
+    font-size: 20px;
+ }
+
+ /* -----------section6---------- */
+
+ .div6{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    align-items: center;
+    background-color: white;
+    padding: 80px 0;
+ }
+ .div6 button{
+    color: black;
+    background-color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid;
+    border-radius: 25px;
+    padding: 12px 25px;
+    margin: 5px;
+ }
+ .divtex{
+    align-self: self-start;
+    padding: 0 0 0 60px;
+ }
+ .pleft{
+    font-size: 32px;
+ }
+ .pright{
+    font-size: 20px;
+ }
+/* --------------section7-------- */
+.div7{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    /* align-items: center; */
+    padding: 80px 0;
+    background-color: #F3F2F0;
+}
+.divsec{
+    padding:0 60px ;
+}
+.sect{
+    color: #B24020;
+    font-size: 32px;
+}
+.secb{
+    font-size: 18px;
+    margin-top: 20px ;
+}
+.div7 img{
+height: 100%;
+width: 80%;
+border-radius: 50%;
+margin: 0 30px;
+}
+/* ---------------section8----------- */
+.div8{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    align-items: center;
+    background-color: white;
+    padding: 80px 0px;
+}
+.leftbox{
+    padding: 0 50px;
+}
+.sis{
+    padding: 0 50px;
+}
+.div8 figcaption{
+    font-size: 32px;
+}
+.first{
+  font-size: 16px;
+  border: 1px solid;
+  border-radius: 25px;
+  padding: 12px 25px;
+  background-color: white;
+  margin: 20px 50px;
+  font-weight: 600;
+  color: rgb(45, 43, 43);
+}
+.second{
+    font-size: 16px;
+  border: 1px solid;
+  border-radius: 6px;
+  padding: 14px 25px;
+  background-color: white;
+  margin: 20px 0;
+  font-weight: 600;
+  color: rgb(45, 43, 43);
+}
+.div8 img{
+    width: 300px;
+    height: 300px;
+}
+/* -----------section9----------- */
+.div9{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+    /* align-items: center; */
+    background-color: white;
+    padding-bottom: 20px;
+}
+.son{
+    background-color: #F3F2F0;
+    padding: 130px 50px;
+
+}
+.secp1{
+    color: #B24020;
+    font-size: 32px;
+}
+.secp2{
+    font-size: 20px;
+}
+.son button{
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid #EAE6DF ;
+    background-color: #EAE6DF;
+    margin-top: 15px;
+    padding: 12px 25px;
+    width:300px ;
+    color: rgb(58, 58, 58);
+    height: 50px;
+    text-align: left;
+}
+.son i{
+    font-size: 15px;
+    float: right;
+}
+.daughter img{
+    width: 90%;
+    height: 100%;
+    border-radius: 50%;
+    padding: 80px 50px;
+
+}
+/* -------------section10------------- */
+.div10{
+    height: 600px;
+    background-image: url(asssets/images/skill.jfif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 20px;
+}
+.div10 p{
+    font-size: 48px;
+    padding: 10px 50px;
+}
+.lbutton{
+    padding: 0 50px;
+}
+.lbutton button{
+    background-color: #0664c3;
+    color: white;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 25px;
+    border: 1px solid #0664c3;
+}
+/* --------------footer--------- */
+.footer{
+    background-color: white;
+}
+.top{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    /* align-items: center; */
+    background-color: #F3F2F0;                                  
+    padding: 25px 0;
+}                                                                               
+.top p{
+    font-size: 18px;
+    font-weight: 600;
+}
+.top ul li{
+    list-style: none;
+    padding-top: 8px;
+}
+.top ul li a{
+    text-decoration: none;
+    color: rgb(36, 36, 36);
+    font-weight: 600;
+    font-size: 14px;
+}
+.top img{
+    width: 80px;
+    height: 80px;
+    margin-left: 20px;
+}
+.bottom{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+/* text-align: center; */
+padding: 0 0 20px 0;
+}
+.bottom a,
+.bottom span{
+ color: rgb(82, 81, 81);
+ text-decoration: none;
+font-size: 12px;
+font-weight: 600;
+}
